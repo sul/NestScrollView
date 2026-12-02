@@ -174,10 +174,6 @@ With `bounces = false`:
 
 `trackedInnerScrollView` is observed through KVO on `contentOffset`. Simultaneous recognition is limited to that scroll view’s pan gesture, so horizontal paging gestures are not affected.
 
-## Example
-
-Open `Demo/Demo.xcodeproj` and run the demo target. The sample combines `NestScrollView` with [PagingMenu](https://github.com/sul/PagingMenu) for a collapsible header plus a multi-page list, and uses negative progress to stretch the header gradient on pull-down.
-
 ## License
 
 MIT License. See [LICENSE](LICENSE) for details.
